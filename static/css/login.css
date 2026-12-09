@@ -1,0 +1,24 @@
+/* Login page - matches UoG CMS look. Put a campus photo at static/img/campus.jpg (optional) */
+.lg{min-height:100vh;display:grid;place-items:center;padding:20px;background:#41705a url(/static/img/panel-bg.jpg) center/cover}
+.shell{display:grid;grid-template-columns:45% 55%;width:100%;max-width:1500px;min-height:min(88vh,820px);border-radius:28px;overflow:hidden;background:#fff;box-shadow:0 20px 60px #0006}
+.pnl{position:relative;color:#fff;padding:clamp(28px,5vw,64px);display:flex;flex-direction:column;justify-content:center;
+background:#3d6a92 url(/static/img/panel-bg.jpg) center/cover}
+.pnl img{width:150px;height:150px;border-radius:24px;box-shadow:0 6px 20px #0004;margin-bottom:22px}
+.bar{width:92px;height:6px;border-radius:4px;background:#C9A227;margin:0 0 22px}.pnl .bar{margin-top:-4px}
+.pnl h1{font:700 2.6rem/1.1 var(--head);margin:0 0 12px;font-family:var(--body)}.pnl p{font-size:1.1rem;opacity:.92;max-width:480px;margin:0 0 28px}
+.ft{display:flex;align-items:center;gap:14px;margin-bottom:12px;font-size:1rem}.ft span{width:46px;height:46px;border-radius:12px;background:#ffffff26;border:1px solid #ffffff33;display:grid;place-items:center;color:#E3B341}
+.frm{padding:clamp(28px,6vw,80px);display:flex;flex-direction:column;justify-content:center;background:#fff;color:#0F172A}
+.frm form{max-width:585px;width:100%;margin:auto}.frm h2{font:700 2.4rem var(--body);color:#0B3A6B;margin:0 0 6px}.sub{color:#5b6b82;margin:0 0 16px;font-size:1.05rem}
+.note{display:flex;gap:12px;align-items:center;background:#FFF7E6;border-left:4px solid #C9A227;border-radius:10px;padding:14px 16px;color:#7a5a10;margin:20px 0 22px}
+.frm label{font-weight:600;color:#0B3A6B;margin:14px 0 8px;font-size:1rem}.frm label b{color:#d62839}
+.inp{position:relative}.inp .i{position:absolute;left:16px;top:50%;transform:translateY(-50%);color:#7b8aa3}
+.inp input{width:100%;min-height:62px;padding:0 52px;background:#EAF0FB;border:1px solid #d5deef;border-radius:14px;font-size:1.1rem;color:#0F172A}
+.inp input:focus{background:#fff;outline:3px solid #0D5BD7}.eye{position:absolute;right:10px;top:50%;transform:translateY(-50%);background:none;border:0;color:#7b8aa3;cursor:pointer;width:44px;height:44px}
+.go{width:100%;min-height:62px;margin-top:28px;border:0;border-radius:14px;color:#fff;font:600 1.15rem var(--body);cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px;background:linear-gradient(90deg,#0B55D2,#1A6BF0);box-shadow:0 8px 20px #0d5bd740;transition:filter .2s,transform .1s}
+.go:hover{filter:brightness(1.1)}.go:active{transform:scale(.99)}
+.dv{display:flex;align-items:center;gap:14px;color:#8a97ab;font-size:.8rem;letter-spacing:.12em;margin:26px 0 16px}.dv:before,.dv:after{content:"";flex:1;height:1px;background:#e3e8f1}
+.man{text-align:center}.man a{font-weight:600;text-decoration:none;color:#0D5BD7;display:inline-flex;gap:8px;align-items:center}
+.cp{text-align:center;color:#8a97ab;font-size:.85rem;margin-top:14px}
+details{margin-top:16px;font-size:.85rem;color:#5b6b82;text-align:center}.dm{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}.dm button{flex:1;min-height:40px;border:1px solid #0B3A6B;background:#fff;color:#0B3A6B;border-radius:10px;cursor:pointer;font:inherit}.dm button:hover{background:#EAF0FB}
+.errm{color:#d62839;font-weight:600;margin:12px 0 0}
+@media(max-width:860px){.shell{grid-template-columns:1fr;border-radius:20px}.pnl{padding:28px}.pnl img{width:96px;height:96px}.pnl h1{font-size:1.8rem}.ft{display:none}.frm h2{font-size:1.8rem}}
