@@ -1,0 +1,9 @@
+{% extends "base.html" %}{% block c %}<h2 class="pt">{{title}}</h2>
+{% if form %}<form class="card" method="post" action="{{form.action}}" {% if form.file %}enctype="multipart/form-data"{% endif %}>
+{% for f in form.fields %}<label for="{{f[0]}}">{{f[1]}}</label>{% if f[2]=='select' %}<select id="{{f[0]}}" name="{{f[0]}}">{% for v,t in f[3] %}<option value="{{v}}">{{t}}</option>{% endfor %}</select>
+{% elif f[2]=='file' %}<input id="{{f[0]}}" type="file" name="{{f[0]}}" required>{% else %}<input id="{{f[0]}}" type="{{f[2]}}" name="{{f[0]}}" required>{% endif %}{% endfor %}
+<p><button class="b">{{form.button or 'Save'}}</button></p></form>{% endif %}
+{{html}}
+{% if headers %}{% if save %}<form method="post" action="{{save}}">{% endif %}<div class="card tw"><table><thead><tr>{% for h in headers %}<th scope="col">{{h}}</th>{% endfor %}</tr></thead><tbody>
+{% for r in rows %}<tr>{% for c in r %}<td>{{c}}</td>{% endfor %}</tr>{% else %}<tr><td colspan="{{headers|length}}">No data yet</td></tr>{% endfor %}</tbody></table></div>
+{% if save %}<p><button class="b">Save</button></p></form>{% endif %}{% endif %}{% endblock %}

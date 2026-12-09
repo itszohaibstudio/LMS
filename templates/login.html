@@ -1,0 +1,22 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sign in - University of Gujrat</title><link rel="icon" href="/static/logo.png">
+<link rel="stylesheet" href="/static/css/style.css"><link rel="stylesheet" href="/static/css/login.css"></head><body>
+{% set P={'user':'M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2 M12 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8z','lock':'M5 11h14v10H5z M8 11V7a4 4 0 0 1 8 0v4','eye':'M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z','shield':'M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z M9 12l2 2 4-4','gauge':'M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20z M12 12l4-4','phone':'M7 2h10v20H7z M11 18h2','info':'M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20z M12 16v-4 M12 8h.01','in':'M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4 M10 17l5-5-5-5 M15 12H3','book':'M2 4h7a3 3 0 0 1 3 3v14a2 2 0 0 0-2-2H2z M22 4h-7a3 3 0 0 0-3 3v14a2 2 0 0 1 2-2h8z'} %}
+{% macro ic(n) %}<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="{{P[n]}}"/></svg>{% endmacro %}
+<div class="lg"><div class="shell">
+<section class="pnl"><img src="/static/logo.png" alt="University of Gujrat logo"><div class="bar"></div><h1>University of Gujrat</h1>
+<p>University Management System for a connected, efficient and digitally empowered campus.</p>
+<div class="ft"><span>{{ic('shield')}}</span>Secure access to university services</div>
+<div class="ft"><span>{{ic('gauge')}}</span>Centralized academic management</div>
+<div class="ft"><span>{{ic('phone')}}</span>Access your services anywhere</div></section>
+<main class="frm"><form method="post"><h2>Welcome Back</h2><p class="sub">Sign in to access the UOG Campus Management System</p><div class="bar"></div>
+<div class="note">{{ic('info')}}For password reset, please visit the office of your respective HOD.</div>
+<label for="u">User ID <b>*</b></label><div class="inp">{{ic('user')}}<input id="u" name="username" autocomplete="username" required></div>
+<label for="p">Password <b>*</b></label><div class="inp">{{ic('lock')}}<input id="p" name="password" type="password" autocomplete="current-password" required>
+<button class="eye" type="button" aria-label="Show password" onclick="t()">{{ic('eye')}}</button></div>
+{% if err %}<p class="errm" role="alert">{{err}}</p>{% endif %}
+<button class="go">{{ic('in')}} Sign In</button>
+<div class="dv">MOBILE ACCESS</div><div class="man"><a href="#">{{ic('book')}} Student User Manual</a></div>
+<p class="cp">&copy; 2026 University of Gujrat &bull; CMS</p>
+<details><summary>Demo accounts (password 123)</summary><div class="dm"><button type="button" onclick="f('student')">Student</button><button type="button" onclick="f('teacher')">Teacher</button><button type="button" onclick="f('hod')">HOD</button><button type="button" onclick="f('admin')">Admin</button></div></details>
+</form></main></div></div>
+<script>function f(x){u.value=x;p.value='123'}function t(){p.type=p.type=='password'?'text':'password'}</script></body></html>
